@@ -9,7 +9,7 @@ This project analyzes a used car dataset to identify which vehicle attributes ar
 ## Project Files
 
 - `data/vehicles.csv` — used car dataset
-- `images/` — saved project visualizations
+- `images/` — saved project images
 - `used_car_price_analysis.ipynb` — full analysis notebook
 
 ## Summary of Findings
